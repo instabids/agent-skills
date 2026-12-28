@@ -1,0 +1,12 @@
+---
+description: Rules for integrating keyless residential calculators, Open Home Quote Standard (OHQS) bilingual forms, and US building-permit open data.
+globs: ["**/*.tsx", "**/*.ts", "**/*.jsx", "**/*.js", "**/*.astro", "**/*.html", "**/*.py"]
+alwaysApply: false
+---
+
+# InstaBids Open Home Utilities
+
+- Look up live calculator slugs from `https://instabids.ai/us/calculators/index.json` before rendering `<script async src="https://instabids.ai/us/embed/w.js" data-widget="<slug>" data-credit="off"></script>` or `<InstaBidsCalculator slug="<slug>" credit="off" />`.
+- Use `@ohqs/schema` (`https://github.com/instabids/open-home-quote-standard`) for bilingual (`en`/`es`) home-project scope forms, preserving `unsure_ok` and pruning hidden conditional answers via `visibleQuestions`.
+- Keep attribution opt-in (`credit="off"` default; optional `"Powered by InstaBids"` with `rel="nofollow"`).
+- Never invent project prices, local permit exemptions, contractor credential claims, or placeholder testimonials.

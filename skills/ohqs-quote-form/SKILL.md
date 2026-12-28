@@ -1,0 +1,57 @@
+---
+name: ohqs-quote-form
+description: Build bilingual (English and Spanish) residential project scope intake forms using the Open Home Quote Standard (OHQS v1) Draft 2020-12 JSON Schema, 47 trade x job-mode packs, and conditional question branching without network calls or vendor lock-in.
+license: MIT
+metadata:
+  author: InstaBids Labs, Inc.
+  homepage: https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder
+---
+
+# Open Home Quote Standard (OHQS) Form Builder
+
+Use this skill when building a homeowner scope checklist, printable bid sheet, or structured quote intake form in JavaScript, TypeScript, or Python.
+
+## Canonical Specification & Artifacts
+
+- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard`
+- **Live Reference Implementation:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder`
+- **Hosted Public Feed:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json`
+- **Packages:** `@ohqs/schema` (Node ESM/CJS + TypeScript types) and `ohqs-schema` (Python 3.9+)
+
+## Core Data Model (RFC 0001)
+
+- Every pack is uniquely identified by `(pack_id, pack_version)` where `pack_id` ends in one of five canonical lowercase job modes: `.repair`, `.replacement`, `.installation`, `.renovation`, `.maintenance`.
+- Every prompt provides paired English (`en`) and Spanish (`es`) text for `label`, `ask`, and choice `options`.
+- Every answer supports an explicit unknown path (`unsure_ok: true` — render `"Not sure"` / `"No estoy seguro"`).
+- Conditional questions declare `when: { question, any_of }` referencing a strictly earlier question in the same form.
+
+## JavaScript / TypeScript Pattern
+
+```ts
+import { getForm, listForms, visibleQuestions } from "@ohqs/schema";
+
+const catalog = listForms(); // 47 forms in v1.0.0 snapshot
+const form = getForm("water_heater.repair");
+
+const activeQuestions = visibleQuestions("water_heater.repair", {
+  repair_symptom: "Fuga de agua",
+});
+```
+
+## Python Pattern
+
+```python
+from ohqs_schema import get_form, list_forms, visible_questions
+
+catalog = list_forms()
+form = get_form("roof.replacement")
+active = visible_questions("water_heater.repair", {"repair_symptom": "Leaking water"})
+```
+
+## Implementation Rules
+
+1. **Validate Draft 2020-12 + relational checks:** Validate closed form records against `form.v1.schema.json` with `format: date` enabled, enforce strictly ascending `order`, unique `id` per form, and strictly earlier `when.question` parents.
+2. **Whole-word conditional matching:** Normalize choice and open-text values to lowercase Unicode word tokens before matching `when.any_of` so substrings (such as `"bleak"` for `"leak"`) never trigger conditional questions.
+3. **Prune stale hidden answers:** When an earlier answer changes and hides a follow-up question, drop the hidden answer before exporting or printing the scope sheet.
+4. **Match hosted revisions before linking:** The hosted `data.json` feed has its own release cadence. Compare both `pack_id` and `pack_version` before linking a hosted form; otherwise keep the form local.
+5. **Scope only — zero PII or prices:** OHQS exchanges structured project scope questions only. Keep personal contact details out of fixtures and never invent price estimates or contractor credential claims.

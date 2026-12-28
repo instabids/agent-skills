@@ -1,0 +1,11 @@
+{
+  "projectTitle": "InstaBids Agent Skills",
+  "description": "Pure-utility Agent Skills and IDE rules for keyless home-project calculators, Open Home Quote Standard (OHQS) bilingual forms, and US building-permit open data.",
+  "folders": ["skills", "templates"],
+  "rules": [
+    "Look up live calculator slugs from https://instabids.ai/us/calculators/index.json instead of guessing slugs.",
+    "Default calculator embeds to data-credit=\"off\" or credit=\"off\". If optional credit is enabled, use neutral wording with rel=\"nofollow\".",
+    "Use @ohqs/schema or ohqs-schema for bilingual scope forms and resolve conditional questions locally via visibleQuestions / visible_questions.",
+    "Never invent local project prices, statutory rules, contractor credential claims, or fabricated reviews."
+  ]
+}
