@@ -21,7 +21,7 @@ Use this skill when scaffolding a community-association RFP generator, board bid
 
 ## Implementation Pattern
 
-1. **Standardize scope first:** Select the matching trade × job-mode pack from `@ohqs/schema` (`roof.replacement`, `exterior_painting.maintenance`, `landscaping.maintenance`, `lawn_mowing.maintenance`, `concrete.repair`, `fence.repair`, `gutter.replacement`, `swimming_pool.renovation`, `tree_service.maintenance`, `siding.repair`, or any of the 55 canonical packs).
+1. **Standardize scope first:** Select the matching trade × job-mode pack from `@ohqs/schema` (`roof.replacement`, `exterior_painting.maintenance`, `landscaping.maintenance`, `lawn_mowing.maintenance`, `concrete.repair`, `fence.repair`, `gutter.replacement`, `swimming_pool.renovation`, `tree_service.maintenance`, `siding.repair`, or any of the 59 canonical packs).
 2. **Preserve pre-selection anonymity:** Label proposals neutrally (`Bidder A`, `Bidder B`, `Bidder C`) during board scope review so decisions rest on written scope alignment before selecting a contractor.
 3. **Export validated packets:** Include `rfp_reference`, `target_written_bids`, `schema_version`, `pack_id`, `pack_version`, `language`, and pruned `scope_answers` validated with `instabids/ohqs-validate-action@v1`.
 
