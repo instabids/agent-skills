@@ -1,6 +1,6 @@
 ---
 name: ohqs-quote-form
-description: Build bilingual (English and Spanish) residential project scope intake forms using the Open Home Quote Standard (OHQS v1) Draft 2020-12 JSON Schema, 50 trade x job-mode packs, and conditional question branching without network calls or vendor lock-in.
+description: Build bilingual (English and Spanish) residential project scope intake forms using the Open Home Quote Standard (OHQS v1) Draft 2020-12 JSON Schema, 55 trade x job-mode packs, and conditional question branching without network calls or vendor lock-in.
 license: MIT
 metadata:
   author: InstaBids Labs, Inc.
@@ -13,7 +13,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 
 ## Canonical Specification & Artifacts
 
-- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.8.0`: 50 forms, 48 live 5-module trade packs, 57 flagship municipal permit overlays across 35 states + DC)
+- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.9.0`: 55 forms, 53 live 5-module trade packs, 67 flagship municipal permit overlays across 45 states + DC)
 - **Live Scope Checklists Hub & Coverage Matrix:** `https://instabids.ai/us/scope-checklists` · `https://instabids.ai/us/scope-checklists/coverage`
 - **Live Reference Implementations:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder` · `https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder`
 - **Hosted Public Feed & Atom Updates:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json` · `https://instabids.ai/us/feed.xml`
@@ -31,7 +31,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 ```ts
 import { getForm, listForms, visibleQuestions } from "@ohqs/schema";
 
-const catalog = listForms(); // 50 forms in v1.8.0 snapshot
+const catalog = listForms(); // 55 forms in v1.9.0 snapshot
 const form = getForm("water_heater.repair");
 
 const activeQuestions = visibleQuestions("water_heater.repair", {

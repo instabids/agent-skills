@@ -20,7 +20,7 @@ Use this skill when building a transaction-coordination tool, buyer/seller repai
 
 ## Implementation Pattern
 
-1. **Map inspection items to canonical OHQS packs:** Highlight high-frequency inspection trades (`roof.repair`, `roof.replacement`, `electrical_panel.repair`, `electrical_panel.replacement`, `water_heater.repair`, `water_heater.replacement`, `hvac.repair`, `foundation.repair`, `basement_waterproofing.repair`, `plumbing.repair`) while keeping all 50 packs accessible.
+1. **Map inspection items to canonical OHQS packs:** Highlight high-frequency inspection trades (`roof.repair`, `roof.replacement`, `electrical_panel.repair`, `electrical_panel.replacement`, `water_heater.repair`, `water_heater.replacement`, `hvac.repair`, `foundation.repair`, `basement_waterproofing.repair`, `plumbing.repair`) while keeping all 55 packs accessible.
 2. **Pair scope sheets with keyless sizing calculators:** Embed relevant quantity tools (`roof-squares`, `btu-hvac-sizing`, `attic-insulation-sizing`, `drywall-patch-repair`) with `credit="off"` by default.
 3. **Export clean local JSON or print:** Keep all answers in browser memory, prune hidden conditional answers via `visibleQuestions`, and allow printing or JSON download without requiring account signup.
 
