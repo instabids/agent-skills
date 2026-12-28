@@ -52,12 +52,12 @@ npx skills add instabids/agent-skills --skill home-energy-rebate-checker
 python3 tests/validate_skills.py
 ```
 
-## Related Repositories
+## Related Repositories & Live Feeds
 
-- **Open Home Quote Standard (`MIT` / `CC BY 4.0`):** [instabids/open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) · [Live Explorer](https://instabids.github.io/open-home-quote-standard/)
+- **Open Home Quote Standard (`v1.3.0`, `MIT` / `CC BY 4.0`):** [instabids/open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) · [Live Explorer](https://instabids.github.io/open-home-quote-standard/) · [Live Coverage Matrix](https://instabids.ai/us/scope-checklists/coverage)
 - **OHQS GitHub Action & CLI (`MIT`):** [instabids/ohqs-validate-action](https://github.com/instabids/ohqs-validate-action)
-- **Calculators SDK & MCP CLI (`MIT`):** [instabids/home-calculators](https://github.com/instabids/home-calculators)
-- **Open Home Datasets (`CC BY 4.0`):** [instabids/open-home-datasets](https://github.com/instabids/open-home-datasets)
+- **Calculators SDK & MCP CLI (`MIT`):** [instabids/home-calculators](https://github.com/instabids/home-calculators) · [213 Live Calculators](https://instabids.ai/us/calculators)
+- **Open Home Datasets (`v1.3.0`, `CC BY 4.0`):** [instabids/open-home-datasets](https://github.com/instabids/open-home-datasets) · [Live Atom Feed (`feed.xml`)](https://instabids.ai/us/feed.xml)
 
 ## License
 

@@ -13,7 +13,7 @@ Use this skill when a user wants to add a residential construction, remodeling, 
 
 ## Live Public Discovery Endpoints
 
-- **Calculator catalog JSON (201 live tools):** `https://instabids.ai/us/calculators/index.json`
+- **Calculator catalog JSON (213 live tools across 11 category sub-hubs):** `https://instabids.ai/us/calculators/index.json`
 - **Universal embed loader:** `https://instabids.ai/us/embed/w.js`
 - **Directory:** `https://instabids.ai/us/calculators`
 - **npm SDK (MIT):** `@instabids/home-calculators` (`https://github.com/instabids/home-calculators`)

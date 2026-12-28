@@ -14,8 +14,11 @@ Use this skill when adding residential building-permit context, state housing-ac
 ## Keyless Open Data Endpoints (CC BY 4.0)
 
 - **Open Data Index & MCP Metadata:** `https://instabids.ai/us/data/mcp.json`
+- **Live OHQS Scope Checklists Coverage Matrix:** `https://instabids.ai/us/scope-checklists/coverage`
+- **2027 U.S. Home Permit Complexity & Code-Cliff Index:** `https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index`
 - **2027 US Home Projects Study (HTML):** `https://instabids.ai/us/research/state-of-us-home-projects-2027`
 - **2027 US Home Projects Study (JSON):** `https://instabids.ai/us/research/state-of-us-home-projects-2027/data.json`
+- **Live Atom Feed (`instabids.ai`):** `https://instabids.ai/us/feed.xml`
 
 ## Safe Integration Pattern
 

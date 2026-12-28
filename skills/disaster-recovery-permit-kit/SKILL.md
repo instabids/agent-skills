@@ -13,6 +13,7 @@ Use this skill when building a municipal, nonprofit, or neighborhood emergency-r
 
 ## Reference links
 
+- Post-storm bid and permit checklist: `https://instabids.ai/us/disaster-recovery-contractor-bid-and-permit-checklist`
 - Municipal building permit directory: `https://instabids.ai/us/building-permits`
 - Optional public-record portal links: `https://instabids.ai/us/check-a-contractor-license`
 - Reference bid-sheet builder: `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder`

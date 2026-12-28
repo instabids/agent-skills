@@ -16,6 +16,7 @@ Use this skill when scaffolding a community-association RFP generator, board bid
 - **MIT Starter Repo:** `https://github.com/instabids/hoa-3bid-portal-starter`
 - **Live Static Demo:** `https://instabids.github.io/hoa-3bid-portal-starter/`
 - **OHQS v1 Specification & Packages:** `https://github.com/instabids/open-home-quote-standard` (`@ohqs/schema`)
+- **HOA 3-Bid RFP & Scope Comparison Kit:** `https://instabids.ai/us/tools/hoa-three-bid-rfp-and-scope-comparison-kit`
 - **Property Manager Reference Hub:** `https://instabids.ai/us/property-managers`
 
 ## Implementation Pattern
