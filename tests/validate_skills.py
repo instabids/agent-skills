@@ -8,8 +8,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EXPECTED_SKILLS = [
     "contractor-site-builder",
+    "disaster-recovery-permit-kit",
+    "hoa-3bid-rfp-builder",
+    "home-energy-rebate-checker",
     "home-project-calculators",
     "ohqs-quote-form",
+    "realtor-inspection-scope-sheet",
     "us-permit-lookup",
 ]
 
