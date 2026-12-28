@@ -13,7 +13,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 
 ## Canonical Specification & Artifacts
 
-- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.4.0`: 47 forms, 34 live 5-module trade packs, 40 flagship municipal permit overlays across 19 states)
+- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.5.0`: 47 forms, 40 live 5-module trade packs, 47 flagship municipal permit overlays across 26 states)
 - **Live Scope Checklists Hub & Coverage Matrix:** `https://instabids.ai/us/scope-checklists` · `https://instabids.ai/us/scope-checklists/coverage`
 - **Live Reference Implementations:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder` · `https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder`
 - **Hosted Public Feed & Atom Updates:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json` · `https://instabids.ai/us/feed.xml`
@@ -31,7 +31,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 ```ts
 import { getForm, listForms, visibleQuestions } from "@ohqs/schema";
 
-const catalog = listForms(); // 47 forms in v1.4.0 snapshot
+const catalog = listForms(); // 47 forms in v1.5.0 snapshot
 const form = getForm("water_heater.repair");
 
 const activeQuestions = visibleQuestions("water_heater.repair", {
