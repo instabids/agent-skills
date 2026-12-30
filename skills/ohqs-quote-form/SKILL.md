@@ -1,6 +1,6 @@
 ---
 name: ohqs-quote-form
-description: Build bilingual (English and Spanish) residential project scope intake forms using the Open Home Quote Standard (OHQS v1) Draft 2020-12 JSON Schema, 175 trade x job-mode packs, and conditional question branching without network calls or vendor lock-in.
+description: Build bilingual (English and Spanish) residential project scope intake forms using the Open Home Quote Standard (OHQS v1) Draft 2020-12 JSON Schema, 250 trade x job-mode packs, and conditional question branching without network calls or vendor lock-in.
 license: MIT
 metadata:
   author: InstaBids Labs, Inc.
@@ -13,7 +13,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 
 ## Canonical Specification & Artifacts
 
-- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.21.2`: 175 adaptive forms with `complexity_tier` & `permit_relevance`, 173 live 5-module trade packs, 77 flagship municipal permit overlays across 45 states + DC / 63 cities, plus MIT zero-dep CRM import/export adapters & `ohqs-crm` CLI for Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr & QuickBooks)
+- **Repository & RFC 0001:** `https://github.com/instabids/open-home-quote-standard` (`v1.22.0`: 250 adaptive forms with `complexity_tier` & `permit_relevance`, 250 live 5-module trade packs, 77 flagship municipal permit overlays across 45 states + DC / 63 cities, plus MIT zero-dep CRM import/export adapters & `ohqs-crm` CLI for Jobber, Housecall Pro, ServiceTitan, Buildertrend, Contractor Foreman, Roofr & QuickBooks)
 - **Live Scope Checklists Hub & Coverage Matrix:** `https://instabids.ai/us/scope-checklists` · `https://instabids.ai/us/scope-checklists/coverage`
 - **Live Reference Implementations:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder` · `https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder`
 - **Hosted Public Feed & Atom Updates:** `https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder/data.json` · `https://instabids.ai/us/feed.xml`
@@ -31,7 +31,7 @@ Use this skill when building a homeowner scope checklist, printable bid sheet, o
 ```ts
 import { getForm, listForms, visibleQuestions } from "@ohqs/schema";
 
-const catalog = listForms(); // 175 forms in v1.21.2 snapshot
+const catalog = listForms(); // 250 forms in v1.22.0 snapshot
 const form = getForm("water_heater.repair");
 
 const activeQuestions = visibleQuestions("water_heater.repair", {
